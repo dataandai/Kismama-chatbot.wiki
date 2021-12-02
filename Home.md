@@ -15,3 +15,10 @@ A szöveg a corpus könyvtárban lévő egyszerű txt file.
 A válaszok soronként helyezkednek el, ékezetesek és nincsen közöttük üres sor. Nem muszály a végére írásjelet tenni, a lényeg, hogy soronként vannak a válaszok. A szövegeket egy folyószöveges környezetből nem érdemes egy az egyben átemelni, hanem válaszokká kell alakítani azokat. 
 
 ## Deployment
+
+A példa során egyszerű lépések mentén végighaladva a saját megoldandó feladathoz igazítjuk az eszközt és egy Kubernetes klaszter segítségével tesszük elérhetővé a konténerizáció után.
+ 
+### 1. Feladat
+Készítsük FAQ megoldást saját weboldalhoz, ami válaszol a leggyakoribb kérdésekre.
+* Vegyük elő a megírt FAQ szöveget és az egyes válaszokat mentsük el soronként. Én a Notepad++ editort szoktam erre használni a praktikussága miatt. Ezután mentsük el a sorokba rendezett szöveget txt formátumban. Ezzel az első lépést megtettük.
+* 
