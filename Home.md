@@ -17,8 +17,15 @@ A válaszok soronként helyezkednek el, ékezetesek és nincsen közöttük üre
 ## Deployment
 
 A példa során egyszerű lépések mentén végighaladva a saját megoldandó feladathoz igazítjuk az eszközt és egy Kubernetes klaszter segítségével tesszük elérhetővé a konténerizáció után.
- 
+
 ### 1. Feladat
 Készítsük FAQ megoldást saját weboldalhoz, ami válaszol a leggyakoribb kérdésekre.
-* Vegyük elő a megírt FAQ szöveget és az egyes válaszokat mentsük el soronként. Én a Notepad++ editort szoktam erre használni a praktikussága miatt. Ezután mentsük el a sorokba rendezett szöveget txt formátumban. Ezzel az első lépést megtettük.
+* Húzzuk le a repo-t saját környezetbe.
+* Vegyük elő a megírt FAQ szöveget és az egyes válaszokat mentsük el soronként. Én a Notepad++ editort szoktam erre használni a praktikussága miatt. Ezután mentsük el a sorokba rendezett szöveget txt formátumban és tegyük bele a corpus alkönyvtárba. Ezzel az első lépést megtettük.
+Nem gond, ha több szöveg is van a corpus alkönyvtárban, mert fájlnév alapján hivatkozzuk a szükséges szöveget.
+* Ezután menjünk át a templates alkönyvtárba az index.html filehoz. Erről rögtön készítsünk egy biztonsági mentést.
+* HTML editorral, vagy valamilyen más szerkesztővel nyissuk meg az index.html- fájlt.
+* <title>Kismama chatbot</title>     , ide írjuk be az általunk kívánt címet
+* Ezután van benne egy textarea, ahol a szöveg az "Itt kérdezhet", ez is átírható.
+* <button id="send" class="button is-primary">Küldés</button>  A gomb feliratát is átírhatjuk, ez indítja meg az eseményeket. 
 * 
