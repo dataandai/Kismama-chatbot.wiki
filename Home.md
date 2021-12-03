@@ -28,4 +28,3 @@ Nem gond, ha több szöveg is van a corpus alkönyvtárban, mert fájlnév alapj
 * <title>Kismama chatbot</title>     , ide írjuk be az általunk kívánt címet
 * Ezután van benne egy textarea, ahol a szöveg az "Itt kérdezhet", ez is átírható.
 * <button id="send" class="button is-primary">Küldés</button>  A gomb feliratát is átírhatjuk, ez indítja meg az eseményeket. 
-* 
