@@ -18,7 +18,7 @@ A válaszok soronként helyezkednek el, ékezetesek és nincsen közöttük üre
 
 A példa során egyszerű lépések mentén végighaladva a saját megoldandó feladathoz igazítjuk az eszközt és egy Kubernetes klaszter segítségével tesszük elérhetővé a konténerizáció után.
 
-### 1. Feladat
+### 1. Feladat: Válasszövegek megadása 
 Készítsük FAQ megoldást saját weboldalhoz, ami válaszol a leggyakoribb kérdésekre.
 * Húzzuk le a repo-t saját környezetbe.
 * Vegyük elő a megírt FAQ szöveget és az egyes válaszokat mentsük el soronként. Én a Notepad++ editort szoktam erre használni a praktikussága miatt. Ezután mentsük el a sorokba rendezett szöveget txt formátumban és tegyük bele a corpus alkönyvtárba. Ezzel az első lépést megtettük.
@@ -28,3 +28,9 @@ Nem gond, ha több szöveg is van a corpus alkönyvtárban, mert fájlnév alapj
 * <title>Kismama chatbot</title>     , ide írjuk be az általunk kívánt címet
 * Ezután van benne egy textarea, ahol a szöveg az "Itt kérdezhet", ez is átírható.
 * <button id="send" class="button is-primary">Küldés</button>  A gomb feliratát is átírhatjuk, ez indítja meg az eseményeket. 
+
+### 2. Feladat: Docker képfájl létrehozása és feltöltése Microsoft Azure container registry-be. 
+*A Dockerfile-hoz nem kell nyúlni, de ebből fogunk képfájlt építeni a következő módon: (A Docker legyen fent a gépen.)
+
+
+### 3. Feladat: Deployment  Azure Kubernetes Szolgáltatás segítségével.
